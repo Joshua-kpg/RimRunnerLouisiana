@@ -696,6 +696,18 @@
    "state": "applied",
    "winner": "away"
   },
+  "262966b5-6d55-4169-81ae-75aaa90c19cb": {
+   "awayMp": "a4491679-5c48-4cb9-a00d-5de91830d5be",
+   "awayScore": 37,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "homeMp": "d1dbaa6b-da93-4b88-996e-6caa6f8c31b0",
+   "homeScore": 28,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
   "27520a69-4697-4ea0-b611-13260fb07828": {
    "awayMp": "b7c4d07d-b8ac-4e31-b283-6584b16b4651",
    "awayScore": 63,
@@ -925,6 +937,18 @@
    "state": "applied",
    "verified": true,
    "winner": "home"
+  },
+  "365c47d7-913e-479d-8bf4-f8d71ba5b0e4": {
+   "awayMp": "c0dd716e-27cb-45ef-a2b1-5489d7779c11",
+   "awayScore": 41,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "homeMp": "afe91e8d-f63c-4d28-9ea1-349f8ef6daf7",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "372cd515-44eb-482e-ab1e-509cef202150": {
    "awayMp": "da1fe23f-5aea-4294-a60e-6d8612bf311d",
@@ -1190,6 +1214,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "45645cce-ce7a-452e-9d9a-ec661b8c4200": {
+   "awayMp": "9e95759e-aa3d-4947-a1b1-688a4885177e",
+   "awayScore": 76,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "homeMp": "688f290c-b0c1-4754-a410-8896d48a4f46",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "45e16e5c-413c-4c2a-ba1b-abf7d0b92134": {
    "awayMp": "2dbf4cab-b46e-478b-a9fd-b1b4b60e88c1",
@@ -3027,6 +3063,18 @@
    "source": "scores-page",
    "state": "applied",
    "verified": true,
+   "winner": "away"
+  },
+  "a1705a71-74bb-49e6-8717-de355086871a": {
+   "awayMp": "681b5e5f-827c-4081-b16b-5e4b2a435cf8",
+   "awayScore": 64,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "homeMp": "a15a8e1f-20c4-4fd4-995d-9b361e8b8bc7",
+   "homeScore": 32,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "away"
   },
   "a1b2f29a-0901-46c7-afc4-ca1eab1f5392": {
