@@ -1250,6 +1250,21 @@
    "verified": true,
    "winner": "away"
   },
+  "14785ed6-bf61-4de1-840f-99a6203ac72a": {
+   "awayMp": "4eeab7f8-f11e-4c60-9df7-ac686b106603",
+   "awayScore": 68,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "la26-x571",
+   "gameType": "non-conference",
+   "homeMp": "d95c0bdd-6ee0-4168-8efe-2513c7f114dd",
+   "homeScore": 27,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "14a67216-53d1-4856-9c16-da92632301b4": {
    "awayMp": "279ab438-08db-4a09-abed-f330cec993b0",
    "awayScore": 21,
