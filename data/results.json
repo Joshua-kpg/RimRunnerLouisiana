@@ -14247,6 +14247,19 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "a1b2d33c-b144-427c-babf-6526146cadb6": {
+   "awayMp": "50435c9e-b1ab-467b-b16f-86b912a60262",
+   "awayScore": 38,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "la26-1011",
+   "homeMp": "312cac3a-4ee4-45b1-9798-f0f4ecdaeaf6",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "a1b2f29a-0901-46c7-afc4-ca1eab1f5392": {
    "awayMp": "6865acc8-28e8-43f7-a071-59d34e201fb3",
    "awayScore": 56,
