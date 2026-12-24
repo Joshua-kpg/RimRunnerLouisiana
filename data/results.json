@@ -23801,6 +23801,19 @@
    "verified": true,
    "winner": "away"
   },
+  "f93fb31c-ee4d-4dcc-b6da-20b4ceb245ad": {
+   "awayMp": "5bbee5b8-d380-471c-8df7-447378b4431a",
+   "awayScore": 37,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "la26-1077",
+   "homeMp": "5d92cdc2-0bd4-43c5-9c52-ccde9898bc52",
+   "homeScore": 62,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "f97b2cb6-699d-4d42-9601-9f97a010c9a1": {
    "awayMp": "979f6700-aec4-4414-bd7f-a878d209e690",
    "awayScore": 48,
